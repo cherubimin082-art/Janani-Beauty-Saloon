@@ -662,8 +662,9 @@ if (curtain) {
     const a = e.target.closest('a[href]');
     if (!a || a.target === '_blank' || e.ctrlKey || e.metaKey || e.shiftKey || e.button !== 0) return;
     const href = a.getAttribute('href');
-    if (!/\.html(#|$)/.test(href)) return;
+    if (!href || href.startsWith('#') || href.startsWith('tel:') || href.startsWith('mailto:') || /^https?:\/\//.test(href)) return;
     const url = new URL(href, location.href);
+    if (url.origin !== location.origin) return;
     if (url.pathname === location.pathname) return; // same page, normal scrolling
     e.preventDefault();
     if (reduceMotion) { location.href = url.href; return; }
