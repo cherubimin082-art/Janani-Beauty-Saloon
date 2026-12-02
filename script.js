@@ -438,6 +438,7 @@ function initGallery() {
       lbVideo.volume = 0;
       lbVideo.src = g.src;
       lbVideo.load();
+      lbVideo.play().catch(() => {});
     } else {
       lbVideo.style.display = 'none';
       lbVideo.pause();
