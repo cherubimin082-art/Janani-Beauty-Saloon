@@ -13,23 +13,32 @@ const CONFIG = {
   mapsQuery: 'Janani Beauty Saloon, Muthu Saravanan Complex, Polachery, Tamil Nadu 600127',
   instagram: '#',
   facebook: '#',
-  // Gallery photos: add a line per photo. cat must be 'hair' (matches the filter tabs)
+  // Gallery photos: add a line per photo. cat must be 'makeup' or 'hair' (matches the filter tabs)
   gallery: [
+    { src: 'images/hero.jpg', title: 'Bridal Glam', label: 'Bridal Makeup', cat: 'makeup' },
+    { src: 'images/about-1.jpg', title: 'Jasmine Fishtail Braid', label: 'Haircut & Hairstyle', cat: 'hair' },
+    { src: 'images/bridal-hair.jpg', title: 'Bridal Hairstyle Collection', label: 'Haircut & Hairstyle', cat: 'hair' },
+    { src: 'images/about-2.jpg', title: 'Rose & Jasmine Braid', label: 'Haircut & Hairstyle', cat: 'hair' },
     // Haircut & Hairstyles — photos
+    { src: 'images/Haircut and hairstyles/WhatsApp Image 2026-12-01 at 3.20.27 PM (1).jpeg', title: 'Elegant Bridal Braid', label: 'Haircut & Hairstyle', cat: 'hair' },
     { src: 'images/Haircut and hairstyles/WhatsApp Image 2026-12-01 at 3.20.27 PM.jpeg', title: 'Classic Hair Style', label: 'Haircut & Hairstyle', cat: 'hair' },
     { src: 'images/Haircut and hairstyles/WhatsApp Image 2026-12-01 at 3.20.28 PM.jpeg', title: 'Floral Hair Design', label: 'Haircut & Hairstyle', cat: 'hair' },
     { src: 'images/Haircut and hairstyles/WhatsApp Image 2026-12-01 at 3.20.29 PM.jpeg', title: 'Silk Blow-Out', label: 'Haircut & Hairstyle', cat: 'hair' },
+    { src: 'images/Haircut and hairstyles/WhatsApp Image 2026-12-01 at 3.20.58 PM (1).jpeg', title: 'Layered Cut', label: 'Haircut & Hairstyle', cat: 'hair' },
     { src: 'images/Haircut and hairstyles/WhatsApp Image 2026-12-01 at 3.20.58 PM.jpeg', title: 'Modern Layers', label: 'Haircut & Hairstyle', cat: 'hair' },
     { src: 'images/Haircut and hairstyles/WhatsApp Image 2026-12-01 at 3.21.00 PM.jpeg', title: 'Jasmine Puff Style', label: 'Haircut & Hairstyle', cat: 'hair' },
+    { src: 'images/Haircut and hairstyles/WhatsApp Image 2026-12-01 at 3.21.01 PM (1).jpeg', title: 'Bridal Updo', label: 'Haircut & Hairstyle', cat: 'hair' },
     { src: 'images/Haircut and hairstyles/WhatsApp Image 2026-12-01 at 3.21.01 PM.jpeg', title: 'Rose Pin-Up Look', label: 'Haircut & Hairstyle', cat: 'hair' },
     { src: 'images/Haircut and hairstyles/WhatsApp Image 2026-12-01 at 3.21.02 PM.jpeg', title: 'Smooth Blowdry', label: 'Haircut & Hairstyle', cat: 'hair' },
     { src: 'images/Haircut and hairstyles/WhatsApp Image 2026-12-01 at 3.21.03 PM.jpeg', title: 'Curled Party Look', label: 'Haircut & Hairstyle', cat: 'hair' },
+    { src: 'images/Haircut and hairstyles/WhatsApp Image 2026-12-01 at 3.21.04 PM (1).jpeg', title: 'Side-Swept Style', label: 'Haircut & Hairstyle', cat: 'hair' },
     { src: 'images/Haircut and hairstyles/WhatsApp Image 2026-12-01 at 3.21.04 PM.jpeg', title: 'Half-Up Half-Down', label: 'Haircut & Hairstyle', cat: 'hair' },
     { src: 'images/Haircut and hairstyles/WhatsApp Image 2026-12-01 at 3.21.05 PM.jpeg', title: 'Loose Wave Finish', label: 'Haircut & Hairstyle', cat: 'hair' },
     { src: 'images/Haircut and hairstyles/WhatsApp Image 2026-12-01 at 3.21.06 PM.jpeg', title: 'Fresh Precision Cut', label: 'Haircut & Hairstyle', cat: 'hair' },
     // Haircut & Hairstyles — videos
     { src: 'images/Haircut and hairstyles/WhatsApp Video 2026-12-01 at 3.20.28 PM.mp4', title: 'Styling in Action', label: 'Haircut & Hairstyle', cat: 'hair', type: 'video' },
     { src: 'images/Haircut and hairstyles/WhatsApp Video 2026-12-01 at 3.20.29 PM.mp4', title: 'Bridal Prep Session', label: 'Haircut & Hairstyle', cat: 'hair', type: 'video' },
+    { src: 'images/Haircut and hairstyles/WhatsApp Video 2026-12-01 at 3.20.59 PM (1).mp4', title: 'Hair Transformation', label: 'Haircut & Hairstyle', cat: 'hair', type: 'video' },
     { src: 'images/Haircut and hairstyles/WhatsApp Video 2026-12-01 at 3.20.59 PM.mp4', title: 'Blow-Dry Magic', label: 'Haircut & Hairstyle', cat: 'hair', type: 'video' },
     { src: 'images/Haircut and hairstyles/WhatsApp Video 2026-12-01 at 3.21.00 PM.mp4', title: 'Curling Masterclass', label: 'Haircut & Hairstyle', cat: 'hair', type: 'video' },
     { src: 'images/Haircut and hairstyles/WhatsApp Video 2026-12-01 at 3.21.02 PM.mp4', title: 'Precision Cut Live', label: 'Haircut & Hairstyle', cat: 'hair', type: 'video' },
