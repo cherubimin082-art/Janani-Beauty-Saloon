@@ -23,7 +23,6 @@ const CONFIG = {
     { src: 'images/Haircut and hairstyles/WhatsApp Image 2026-12-01 at 3.20.27 PM (1).jpeg', title: 'Elegant Bridal Braid', label: 'Haircut & Hairstyle', cat: 'hair' },
     { src: 'images/Haircut and hairstyles/WhatsApp Image 2026-12-01 at 3.20.27 PM.jpeg', title: 'Classic Hair Style', label: 'Haircut & Hairstyle', cat: 'hair' },
     { src: 'images/Haircut and hairstyles/WhatsApp Image 2026-12-01 at 3.20.28 PM.jpeg', title: 'Floral Hair Design', label: 'Haircut & Hairstyle', cat: 'hair' },
-    { src: 'images/Haircut and hairstyles/WhatsApp Image 2026-12-01 at 3.20.29 PM.jpeg', title: 'Silk Blow-Out', label: 'Haircut & Hairstyle', cat: 'hair' },
     { src: 'images/Haircut and hairstyles/WhatsApp Image 2026-12-01 at 3.20.58 PM (1).jpeg', title: 'Layered Cut', label: 'Haircut & Hairstyle', cat: 'hair' },
     { src: 'images/Haircut and hairstyles/WhatsApp Image 2026-12-01 at 3.20.58 PM.jpeg', title: 'Modern Layers', label: 'Haircut & Hairstyle', cat: 'hair' },
     { src: 'images/Haircut and hairstyles/WhatsApp Image 2026-12-01 at 3.21.00 PM.jpeg', title: 'Jasmine Puff Style', label: 'Haircut & Hairstyle', cat: 'hair' },
