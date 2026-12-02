@@ -342,6 +342,8 @@ function initGallery() {
       <figcaption class="g-cap"><small>${g.label}</small><b>${g.title}</b></figcaption>`;
     if (isVideo) {
       const vid = fig.querySelector('video');
+      vid.muted = true;
+      vid.volume = 0;
       fig.addEventListener('mouseenter', () => vid.play().catch(() => {}));
       fig.addEventListener('mouseleave', () => { vid.pause(); vid.currentTime = 0; });
     }
@@ -405,6 +407,8 @@ function initGallery() {
   const lb = document.getElementById('lightbox');
   const lbImg = lb.querySelector('.lb-img');
   const lbVideo = lb.querySelector('.lb-video');
+  lbVideo.muted = true;
+  lbVideo.volume = 0;
   const lbCap = lb.querySelector('.lb-cap');
   const lbCount = lb.querySelector('.lb-count');
   const lbThumbs = lb.querySelector('.lb-thumbs');
@@ -427,6 +431,8 @@ function initGallery() {
     if (isVideo) {
       lbImg.style.display = 'none';
       lbVideo.style.display = '';
+      lbVideo.muted = true;
+      lbVideo.volume = 0;
       lbVideo.src = g.src;
       lbVideo.load();
     } else {
