@@ -344,7 +344,8 @@ function initGallery() {
       const vid = fig.querySelector('video');
       vid.muted = true;
       vid.volume = 0;
-      fig.addEventListener('mouseenter', () => vid.play().catch(() => {}));
+      vid.addEventListener('volumechange', () => { vid.muted = true; vid.volume = 0; });
+      fig.addEventListener('mouseenter', () => { vid.muted = true; vid.volume = 0; vid.play().catch(() => {}); });
       fig.addEventListener('mouseleave', () => { vid.pause(); vid.currentTime = 0; });
     }
     gGrid.appendChild(fig);
@@ -409,6 +410,8 @@ function initGallery() {
   const lbVideo = lb.querySelector('.lb-video');
   lbVideo.muted = true;
   lbVideo.volume = 0;
+  lbVideo.addEventListener('volumechange', () => { lbVideo.muted = true; lbVideo.volume = 0; });
+  lbVideo.addEventListener('loadeddata', () => { lbVideo.muted = true; lbVideo.volume = 0; });
   const lbCap = lb.querySelector('.lb-cap');
   const lbCount = lb.querySelector('.lb-count');
   const lbThumbs = lb.querySelector('.lb-thumbs');
